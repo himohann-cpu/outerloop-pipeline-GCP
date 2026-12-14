@@ -1,4 +1,11 @@
-# Multi-Agent Outer-Loop Pipeline
+# Multi-Agent Outer-Loop Pipeline (earlier GCP snapshot)
+
+> **Note:** This repository is an earlier snapshot of
+> [outerloop-pipeline](https://github.com/himohann-cpu/outerloop-pipeline),
+> which is the maintained version. That repo adds an evaluation harness
+> (`evals/`) that seeds known failures and measures how often the failure
+> agents diagnose and fix them correctly, and how often they would open a
+> harmful PR. Start there unless you specifically want this earlier version.
 
 A CI/CD pipeline with two cooperating agent groups:
 
